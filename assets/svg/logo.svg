@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo Vidrios Alfaro">
+  <title>Vidrios Alfaro</title>
+  <desc>Monograma profesional con las iniciales VA</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <!-- Fondo circular con degradado profesional -->
+  <circle cx="32" cy="32" r="28" fill="url(#bg)" />
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" />
+  <!-- Monograma VA -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- V -->
+    <path d="M16 20 L24 44 L32 20" stroke-width="3.2" />
+    <!-- A -->
+    <path d="M38 44 L46 20 L54 44" stroke-width="3.2" />
+    <line x1="41" y1="32" x2="51" y2="32" stroke-width="3.2" />
+  </g>
+</svg>
